@@ -1,0 +1,335 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    overflow-x: hidden;
+}
+.sky{
+    background-image: url(../images/mountains.png);
+    width: 100vw;
+    height: 50vh;
+    animation: sky 15.5s infinite steps(50);
+    
+    
+}
+.sky img{
+    position: absolute;
+    top: 55px;
+    left: -10px;
+}
+.sun{
+    position: absolute;
+    top: 200px;
+    left: 50vw;
+    transform:(-50%);
+    border-radius: 50%;
+    border: none;
+    width: 100px;
+    height: 100px;
+    animation: sun 16s infinite steps(50) ;
+}
+.boy{
+    position: absolute;
+    top: -100px;
+    animation: boyAnimation 20s infinite linear;
+}
+.boy img{
+    width: 100px;
+}
+.man{
+     position: absolute;
+     width: 100px;
+     height: 300px;
+     display: flex;
+     justify-content: center;
+     align-items: center;
+    top: -190px;
+    animation: mananimation 20s infinite linear;
+}
+.man img{
+    width: 900px;
+    width: 400px;
+}
+.ground{
+    width: 100vw;
+    position: relative;
+    height: 50vh;
+    background-color: green;
+}
+.carroad{
+    width: 100vw;
+    position: relative;
+    top: 50px;
+    bottom: 20px;
+    height: 150px;
+    background-image:url(../images/road.png) ;
+    background-repeat: no-repeat;
+    background-size: cover;
+    
+}
+.carroad img{
+    position: absolute;
+    height: 400px;
+    top: -200px;
+    animation: infinite caranimation 5s linear;
+}
+#ferrari{
+     position: absolute;
+    height: 200px;
+    top: -15px;
+    animation: infinite ferrarianimation 5s linear;
+}
+
+.road{
+    width: 100vw;
+    position: absolute;
+    top: 200px;
+    bottom: 20px;
+    position: absolute;
+    height: 100px;
+    background-color: grey;
+}
+@keyframes sun {
+   0%{
+    top: 100px;
+    left: 50vw;
+    background-color: #ffd700;
+    box-shadow: 0 0 30px 50px rgba(255, 165, 0,0.3);
+   }/* gun tepede*/
+   7.69%{
+    top: 200px;
+    left: 50vw;
+    background-color: #ffff33;
+    box-shadow: 0 0 30px 50px rgba(255, 223, 0,0.4);
+   }/*gun ortada*/
+    15.38%{
+     top: 300px;
+     left: 50vw;
+     background-color: #ff8c00;
+     box-shadow: 0 0 30px 50px rgba(255, 140, 0, 0.5);
+    }/*gun batir*/
+    23.07%{
+     top: 400px;
+     left: 50vw;
+     background-color: #ff4500;
+     box-shadow: 0 0 30px 50px rgba(255, 69, 0, 0.5);
+    }/*gun batdi*/
+    30.76%{
+     top: 300px;
+     left: 50vw;
+     background-color:#C0C0C0;
+     box-shadow: 0 0 30px 50px rgba(220, 220, 220, 0.4);
+    }/*ay cixmaq uzredi*/
+    38.45%{
+     top: 200px;
+     left: 50vw;
+     background-color:#ffffff;
+     box-shadow: 0 0 30px 50px rgba(255, 255, 255,0.3);
+    }/*ay ortadadi*/
+    46.14%{
+     top: 100px;
+     left: 50vw;
+     background-color: #ffffcc;
+     box-shadow: 0 0 30px 50px rgba(255, 255, 204,0.4);
+    }/*ay tepededi*/
+    53.83%{
+     top: 200px;
+     left: 50vw;
+     background-color:#ffffff;
+     box-shadow: 0 0 30px 50px rgba(255, 255, 255,0.3);
+    }/*ay ortadadi*/
+    61.52%{
+     top: 300px;
+     left: 50vw;
+     background-color:#C0C0C0;
+     box-shadow: 0 0 30px 50px rgba(220, 220, 220, 0.4);;
+    }/* ay batir*/
+    69.21%{
+     top: 400px;
+     left: 50vw;
+     background-color: #C0C0C0;
+     box-shadow: 0 0 30px 50px rgba(220, 220, 220, 0.4);;
+    }/*ay batdi*/
+    76.90%{
+     top: 300px;
+     left: 50vw;
+     background-color: #ff8c00;
+     box-shadow: 0 0 30px 50px rgba(255, 140, 0, 0.5);
+    }/*gun cixmaq uzredi*/
+    84.59%{
+     top: 200px;
+     left: 50vw;
+     background-color: #ffff33;
+    box-shadow: 0 0 30px 50px rgba(255, 223, 0,0.4);
+    }/*gun ortadadi*/
+    92.28%{
+     top: 100px;
+     left: 50vw;
+     background-color: #ffd700;
+    box-shadow: 0 0 30px 50px rgba(255, 165, 0,0.3);
+    }/*gun tepededi*/
+    100%{
+     top: 100px;
+     left: 50vw;
+     background-color: #ffd700;
+    box-shadow: 0 0 30px 50px rgba(255, 165, 0,0.3);
+    }/*gun tepededi*/
+}
+@keyframes sky {
+    0%{
+        background: linear-gradient(#ffd700,#87ceeb);
+    }/*gun tepede*/
+    7.69%{
+        background: linear-gradient( #00bfff, #ffff33);
+    }/*gun ortada*/
+    15.38%{
+        background: linear-gradient(#ff8c00,#ffb347);
+    }/*gun batir*/
+    23.07%{
+        background: linear-gradient(#ff4500,#eefb03);
+    }/*gun batdi*/
+    30.76%{
+        background: linear-gradient(#2347fc,#00008b);
+    }/*ay cixmaq uzredi*/
+    38.45%{
+        background: linear-gradient(#0e3cf7,#00008b);
+    }/*ay ortadadi*/
+    46.14%{
+        background: linear-gradient(#2b07f8,#00008b);
+    }/*ay tepededi*/
+    53.83%{
+        background: linear-gradient(#0031f5,#00008b);
+    }/*ay ortadadi*/
+    61.52%{
+        background: linear-gradient(#022bfd,#00008b);
+    }/* ay batir*/
+    69.21%{
+        background: linear-gradient(#2347fc,#00008b);
+    }/*ay batdi*/
+    76.90%{
+        background: linear-gradient(#ff8c00,#ffb347);
+    }/*gun cixmaq uzredi*/
+    84.59%{
+        background: linear-gradient(#ffff33,#00bfff);
+    }/*gun ortadadi*/
+    92.28%{
+        background: linear-gradient(#ffd700,#87ceeb);
+    }/*gun tepededi*/
+    100%{
+        background: linear-gradient(#ffd700,#87ceeb);
+    }/*gun tepededi*/
+
+}
+
+@keyframes boyAnimation {
+    0%{
+        left: -200px;
+        transform: scale(1);
+    }
+    40%{
+        left: 1300px;
+        transform: scale(1);
+    }
+    50%{
+        left: 1550px;
+        transform: scaleX(1);
+    }
+    70%{
+        left: 1550px;
+        transform: scaleX(-1);
+    }
+    90%{
+        transform: scaleX(-1);
+    }
+    100%{
+        left: -200px;
+        transform: scaleX(-1);
+    }
+}
+@keyframes caranimation{
+    0%{
+        left: -1000px;
+    }
+    25%{
+        transform: scaleX(1);
+    }
+    40%{
+        transform: scaleX(1);
+    }
+    45%{
+        transform: scaleX(-1);
+    }
+    50%{
+        left: 2000px;
+        overflow: hidden;
+        transform: scaleX(-1);
+    }
+    75%{
+        transform: scaleX(-1);
+    }
+    90%{
+        transform: scaleX(-1);
+    }
+    100%{
+        left: -1000px;
+        transform: scaleX(-1);
+    }
+} 
+@keyframes ferrarianimation {
+    0%{
+         right: -1000px;
+    }
+    25%{
+        transform: scaleX(1);
+    }
+    40%{
+        transform: scaleX(1);
+    }
+    45%{
+        transform: scaleX(-1);
+    }
+    50%{
+        right: 2000px;
+        overflow: hidden;
+        transform: scaleX(-1);
+    }
+    75%{
+        transform: scaleX(-1);
+    }
+    90%{
+        transform: scaleX(-1);
+    }
+    100%{
+        right: -2000px;
+        transform: scaleX(-1);
+    }
+    
+}
+@keyframes mananimation{
+     0%{
+        right: -200px;
+        transform: scaleX(-1);
+    }
+    40%{
+        right: 1300px;
+        transform: scalex(-1);
+    }
+    50%{
+        right: 1550px;
+        transform: scaleX(-1);
+    }
+    70%{
+        right: 1550px;
+        transform: scaleX(1);
+    }
+    90%{
+        transform: scaleX(1);
+    }
+    100%{
+        right: -200px;
+        transform: scaleX(1);
+    }
+    
+}
